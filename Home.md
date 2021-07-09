@@ -7,6 +7,7 @@ This is a documentation wiki that lists common practices to be followed in this 
 1. [Code Documentation](https://github.com/Hackerstat/website/wiki/Code-Documentation)
 2. [Branch Naming](https://github.com/Hackerstat/website/wiki/Branch-Naming)
 3. [Issue Content](https://github.com/Hackerstat/website/wiki/Issue-Content)
+4. [How To Add Integrations](https://github.com/Hackerstat/website/wiki/How-To-Add-Integrations)
 
 ### Contact
 
