@@ -4,9 +4,9 @@ This is a documentation wiki that lists common practices to be followed in this 
 
 ## Table of Contents
 
-1. Code Documentation
-2. Branch Naming
-3. Issue Content
+1. [Code Documentation](https://github.com/Hackerstat/website/wiki/Code-Documentation)
+2. [Branch Naming](https://github.com/Hackerstat/website/wiki/Branch-Naming)
+3. [Issue Content](https://github.com/Hackerstat/website/wiki/Issue-Content)
 
 ### Contact
 
